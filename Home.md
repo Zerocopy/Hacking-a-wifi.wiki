@@ -1,3 +1,3 @@
 Welcome to the Hacking-a-wifi wiki!
 
-First I downloaded vmware workstation from vmplayer.com and then I downloaded kali linux from kali.org. I installed vmware workstation and extracted kali linux to my desktop. I imported kali linux into vmware workstation.
+First I downloaded vmware workstation from vmplayer.com and then I downloaded kali linux from kali.org. I installed vmware workstation and extracted kali linux to my desktop. I imported kali linux into vmware workstation. I booted up kali linux and realized it wasnt recognizing my wifi adapter by typing in "iwconfig" in a terminal window. I went to google and youtube to search for a fix. I saw a lot of fixes so I tried them all. I unplugged the wifi adapter to see if it fixed it. Then I went to the network settings and changed it to a bridged connection so it would use the connection from my desktop which is also connected using the wifi adapter. Still didnt fix it.
